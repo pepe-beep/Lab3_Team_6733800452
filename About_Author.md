@@ -17,5 +17,5 @@ Semester 2/2569
 Author: Achirawat Buengsai
 My personal quote: Fortis Fortuna adiuvat
 Don't wait for something outside of yourself to make your dream comes true.
-I am responsible for: FizzBuzz
+I am responsible for: Buzz and FizzBuzz
 Semester 2/2569
